@@ -1,0 +1,20 @@
+# Dependencies
+node_modules/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Human materials (music, etc) - not for public repo
+human-materials-ignore/
+
+# Logs
+*.log
+
+# Local environment
+.env
+.env.local
